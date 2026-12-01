@@ -10,7 +10,7 @@ log = logging.getLogger(__name__)
 def alert_on_failure(context):
     ti = context["task_instance"]
     log.error("MASTER PIPELINE FAILURE: task=%s", ti.task_id)
-    # Later: add email / Slack / Telegram here
+    
 
 
 def trigger_and_wait(task_id: str, dag_id: str) -> TriggerDagRunOperator:
